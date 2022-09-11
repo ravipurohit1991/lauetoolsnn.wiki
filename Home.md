@@ -1,3 +1,3 @@
 Welcome to the lauetoolsnn wiki!
 
-WIKI coming soon
+Documentation (under construction) at https://ravipurohit1991.github.io/lauetoolsnn/
